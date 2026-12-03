@@ -31,16 +31,29 @@ Fretboard
   Processing", https://zenodo.org/records/15571083); no file from PDMX is included in this program.
   Body outlines & patterns from 3D models: see "Fretboard bodies made from 3D models" below.
 
+Harp
+  Fully original work by Anasentrik, written directly in this mod: strings (1 string = 1 note), the single row and
+  the two-plane V layout, string lighting / vibration, effects. The harp body (frame) comes from 3D models: see
+  "Harp bodies made from 3D models" below.
+
+Lyric
+  Fully original work by Anasentrik, written directly in this mod: the lyric aligner script (lyrics_align.py), the
+  timeline lyrics lane, layouts, random fonts, animations, the caption template engine and its JSON format.
+  The aligner only calls openly licensed models and libraries that the user downloads with the in-game installer
+  (nothing of them is included in this program); see "Lyrics engine" below.
+  Caption templates: 8 are original (box, oneword, grow, creator, underline, typewriter, keyword, bubble). The other 41
+  are adapted from the caption presets of tscaps (presets folder only), Copyright (c) 2026 Franco Zanardi, MIT License,
+  https://github.com/francozanardi/tscaps . Their values were rewritten into this mod's own template format under new
+  names and are drawn by this mod's own renderer; no tscaps program code is used. The MIT notice is inside the jar:
+  licenses/CAPTION-TEMPLATES-NOTICE.txt
+
 Bounce
-  Based on Bouncing Playground, Copyright (C) 2026 Anasentrik, GPL-3.0-or-later
-  https://github.com/anasentrik/bouncing-playground
-  Bouncing Playground is a heavily modified version of midi-playground by Anasentrik, who wrote or changed the
-  physics, motion modes, effects, 3D depth, menus and settings, the clip timeline editor, sheet music / audio / video
-  input, and recording.
-  midi-playground, Copyright (C) quasar098 and the original contributors, GPL-3.0
-  https://github.com/quasar098/midi-playground
-  Contributors: quasar098, TheCodingCrafter, PurpleJuiceBox, sled45, Times0, Spring-Forever-with-me, sj-dan,
-  cangerjun, lucmsilva651, leo539, simpansoftware, slideglide, Guavvva, zetlen, SpeckyYT, suzuuuuu09
+  Fully original work by Anasentrik. The engine follows Bouncing Animation, Copyright (C) 2026 Anasentrik,
+  GPL-3.0-or-later, https://github.com/anasentrik/Bouncing-Animation
+  (all of its code is Anasentrik's own work): the map builder (pathgen.py) and the motion modes Pitch-follow, Spiral,
+  Tunnel, Maze, Arena and Stairs (scenes.py) were rewritten in Java and adapted to Minecraft blocks
+  (BounceMap.java, BounceScenes.java), and the timeline keys follow its video editor style shortcuts.
+  The audio onset detector (Onsets.java), the effects and the in-world rendering were written directly in this mod.
 
 Hop & Sheet Music Bounce
   Concept from AMV (Automatic Melody Visualizer), a Blender add-on by Patrick / Polyfjord, GPL-3.0-or-later
@@ -162,6 +175,12 @@ Bravura music font (SMuFL), Copyright (c) Steinberg Media Technologies GmbH, SIL
 Edwin font (used to draw score text into the symbol atlas), SIL Open Font License 1.1
   License text: assets/musicanim/textures/sheet/LICENSE-Edwin.txt
 
+Lyric fonts, SIL Open Font License 1.1, bundled unmodified
+  Anton, Copyright 2020 The Anton Project Authors (https://github.com/googlefonts/AntonFont)
+  Poppins Bold Italic, Copyright 2020 The Poppins Project Authors (https://github.com/itfoundry/Poppins)
+  Pacifico, Copyright 2018 The Pacifico Project Authors (https://github.com/googlefonts/Pacifico)
+  License texts inside the jar: licenses/Anton-OFL.txt, licenses/Poppins-OFL.txt, licenses/Pacifico-OFL.txt
+
 JLayer 1.0.1 (MP3 decoder), JavaZOOM, GNU LGPL                     http://www.javazoom.net/javalayer/javalayer.html
 JOrbis 0.0.17.4 (OGG Vorbis decoder), JCraft, GNU LGPL              http://www.jcraft.com/jorbis/
 jFLAC codec 1.5.2 (FLAC decoder)                                    https://github.com/nguillaumin/jflac
@@ -169,9 +188,25 @@ jFLAC codec 1.5.2 (FLAC decoder)                                    https://gith
   project page).
 
 
+Lyrics engine (downloaded by the user, not included)
+----------------------------------------------------
+
+When the user presses "Install the lyrics engine", these are downloaded from their official sources into the
+.lyrics-engine folder inside the songs folder. None of them is included in this program, and every one allows
+commercial use:
+  uv (Astral) Apache-2.0 / MIT; Python 3.12 (python-build-standalone) PSF License; PyTorch & torchaudio BSD-3-Clause;
+  Demucs (htdemucs model) MIT; openai-whisper (turbo model) MIT; wav2vec 2.0 large LV-60k fine-tuned on LibriSpeech
+  960h (torchaudio WAV2VEC2_ASR_LARGE_LV60K_960H, from fairseq) MIT.
+  The same engine (Demucs only) is used by "Separate vocals" in the Bounce and Orbit settings.
+  The multilingual MMS aligner (CC-BY-NC 4.0) is deliberately not used. Notice inside the jar:
+  licenses/LYRICS-ENGINE-NOTICE.txt
+Fonts downloaded with the font browser come from the open font catalog at fonts.google.com (SIL OFL 1.1 / Apache-2.0 /
+Ubuntu Font License); each font's license file is saved next to it. Lyrics are never included: users paste their own
+or fetch them from lrclib.net, and they stay in the user's own song files.
+
 Disclaimer
 ----------
 
 This project is not an official Minecraft product. It is not approved by or associated with Mojang or Microsoft.
-Songs, scores, and audio you load into the mod, and videos made with it, are not covered by this license and belong to
+Songs, scores, lyrics, and audio you load into the mod, and videos made with it, are not covered by this license and belong to
 their respective owners.
