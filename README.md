@@ -24,7 +24,7 @@ The same `LICENSE` and `COPYRIGHT` files are included inside every released jar.
 | Lyric | Original work by Anasentrik (aligner, layouts, animations, template engine) | GPL-3.0 |
 | Harp bodies | Side shapes & colors taken from 3 Sketchfab models by their authors (names & links in [COPYRIGHT](COPYRIGHT)) | CC BY 4.0 |
 | Bounce | Original work by Anasentrik: the engine (map builder, motion modes, note modes) and the timeline keys follow Bouncing Animation (Anasentrik), rewritten in Java for Minecraft blocks | GPL-3.0 |
-| Hop & Sheet | Concept from AMV (Automatic Melody Visualizer), a Blender add-on by Patrick / [Polyfjord](https://www.youtube.com/@Polyfjord) ([tools.polyfjord.com](https://tools.polyfjord.com)), rewritten in Java with a new notation engine | GPL-3.0 |
+| Hop & Sheet | Original code by Anasentrik, written directly in the mod (ball paths, note bars, notation engine that follows standard music notation) | GPL-3.0 |
 | Spectrum Orbit | Concept from [Metriq Visualizer](https://github.com/MetriqOrg/Metriq-Visualizer) (not affiliated with Metriq Foundation) | MPL-2.0 |
 | Fretboard bodies | Outlines & patterns taken from 22 Sketchfab models by their authors (names & links in [COPYRIGHT](COPYRIGHT)) | CC BY 4.0 |
 | Caption templates | 8 original; 41 adapted from the [tscaps](https://github.com/francozanardi/tscaps) presets (Franco Zanardi), rewritten as our own JSON format under new names | MIT |

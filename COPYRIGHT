@@ -56,10 +56,10 @@ Bounce
   The audio onset detector (Onsets.java), the effects and the in-world rendering were written directly in this mod.
 
 Hop & Sheet Music Bounce
-  Concept from AMV (Automatic Melody Visualizer), a Blender add-on by Patrick / Polyfjord, GPL-3.0-or-later
-  https://tools.polyfjord.com  -  https://www.youtube.com/@Polyfjord
-  Rewritten in Java for Minecraft. The notation engine (key, spelling, beams, ties, staves) is new and follows the
-  rules of standard music notation instead of AMV's duration-based symbols.
+  Code written by Anasentrik directly in this mod: the ball paths and merging, the note bars, and the notation engine
+  (key, spelling, beams, ties, staves), which follows the rules of standard music notation. A ball hopping along notes
+  or sheet music is a common idea shared by several music visualizers; no code or file from any of them is included.
+  The music symbols come from the Bravura and Edwin fonts (SIL OFL 1.1), see the font section below.
 
 Spectrum Orbit
   Concept and analysis approach from Metriq Visualizer, Copyright (c) 2026 Metriq Foundation, Inc., MPL-2.0
