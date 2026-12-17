@@ -20,12 +20,17 @@ The same `LICENSE` and `COPYRIGHT` files are included inside every released jar.
 |---|---|---|
 | Basic & Piano | Original work by Anasentrik: piano-visualizer-mcversion-26.3 | GPL-3.0 |
 | Fretboard | Original work by Anasentrik, written directly in the mod (TAB readers incl. own PDF reader, auto-fingering, bodies); symbols recognised by [SMuFL](https://www.w3.org/2021/03/smufl14/) code points, tested on the [PDMX](https://zenodo.org/records/15571083) dataset (not included) | GPL-3.0 |
-| Harp | Original work by Anasentrik (strings, single row / V layout, lighting, effects); the harp body comes from 3D models (row below) | GPL-3.0 |
+| Harp | Original work by Anasentrik (strings, single row, V and X layouts, lighting, effects); the harp body comes from 3D models (row below) | GPL-3.0 |
 | Lyric | Original work by Anasentrik (aligner, layouts, animations, template engine) | GPL-3.0 |
 | Harp bodies | Side shapes & colors taken from 3 Sketchfab models by their authors (names & links in [COPYRIGHT](COPYRIGHT)) | CC BY 4.0 |
 | Bounce | Original work by Anasentrik: the engine (map builder, motion modes, note modes) and the timeline keys follow Bouncing Animation (Anasentrik), rewritten in Java for Minecraft blocks | GPL-3.0 |
 | Hop & Sheet | Original code by Anasentrik, written directly in the mod (ball paths, note bars, notation engine that follows standard music notation) | GPL-3.0 |
 | Spectrum Orbit | Concept from [Metriq Visualizer](https://github.com/MetriqOrg/Metriq-Visualizer) (not affiliated with Metriq Foundation) | MPL-2.0 |
+| Spectrogram (radial) | Original work by Anasentrik (rings, bowl shape, camera, shaders) | GPL-3.0 |
+| Waveform trail | Original work by Anasentrik (analysis, trail, shapes, rope motion, shaders) | GPL-3.0 |
+| MIDI Printing & Waveform Printing | Original work by Anasentrik (printing machine, layouts, physics, room, shaders) | GPL-3.0 |
+| Materials | Original shaders by Anasentrik; block textures are read from the player's own game, none included | GPL-3.0 |
+| Color maps | Standard scientific color maps (names & authors in [COPYRIGHT](COPYRIGHT)) | CC0 / Apache-2.0 |
 | Fretboard bodies | Outlines & patterns taken from 22 Sketchfab models by their authors (names & links in [COPYRIGHT](COPYRIGHT)) | CC BY 4.0 |
 | Caption templates | 8 original; 41 adapted from the [tscaps](https://github.com/francozanardi/tscaps) presets (Franco Zanardi), rewritten as our own JSON format under new names | MIT |
 | Lyric fonts | Anton, Poppins, Pacifico (bundled) | SIL OFL 1.1 |

@@ -32,8 +32,8 @@ Fretboard
   Body outlines & patterns from 3D models: see "Fretboard bodies made from 3D models" below.
 
 Harp
-  Fully original work by Anasentrik, written directly in this mod: strings (1 string = 1 note), the single row and
-  the two-plane V layout, string lighting / vibration, effects. The harp body (frame) comes from 3D models: see
+  Fully original work by Anasentrik, written directly in this mod: strings (1 string = 1 note), the single row, V and
+  X layouts, string lighting / vibration, effects. The harp body (frame) comes from 3D models: see
   "Harp bodies made from 3D models" below.
 
 Lyric
@@ -69,6 +69,31 @@ Spectrum Orbit
   License 2.0 (https://mozilla.org/MPL/2.0/), which allows them to be combined with this GPL-3.0 program.
   This project is not affiliated with, sponsored by, or endorsed by Metriq Foundation. "Metriq" is their trademark;
   it is used here only to name the origin of the concept.
+
+Spectrogram (radial)
+  Original work by Anasentrik: the rings, the bowl shape, the camera and the shaders were first written as Anasentrik's
+  own web prototype, then ported to this mod. It shares its sound analysis with Spectrum Orbit (see above). The general
+  look is inspired by radial spectrogram videos found online; no code, model, image or sound from them is used.
+
+Waveform trail
+  Original work by Anasentrik: the sound analysis, the trail and its steering, the shapes, the follow-through (rope)
+  motion, the wet floor, the cameras and the shaders were first written as Anasentrik's own web prototype, then ported
+  to this mod. The general look is inspired by 3D waveform videos found online; no code, model, image or sound from them
+  is used.
+
+MIDI Printing & Waveform Printing
+  Original work by Anasentrik: the printing machine, its layouts (row, stairs, helix, piano, ...), the fall / pile /
+  cloth physics, the room, the cameras and the shaders were first written as Anasentrik's own web prototype, then ported
+  to this mod. MIDI Printing prints the notes, Waveform Printing prints the sound. The general look is inspired by
+  3D-printer style music videos found online; no code, model, image or sound from them is used.
+
+Materials (paint, plastic, metal, chrome, brushed, candy, jelly, glass, frosted glass)
+  Original shaders by Anasentrik. Block textures are read from the player's own game at run time; none is included.
+
+Color maps (plasma, viridis, magma, inferno, cividis, turbo, coolwarm)
+  Tables of the standard scientific color maps: viridis, magma, inferno, plasma by S. van der Walt, N. Smith and
+  E. Firing (CC0); cividis by J. Nunez, C. Anderton and R. Renslow; turbo by A. Mikhailov, Copyright 2019 Google LLC
+  (Apache-2.0); coolwarm after K. Moreland.
 
 
 Logo, icon and Sampler
@@ -184,8 +209,8 @@ Lyric fonts, SIL Open Font License 1.1, bundled unmodified
 JLayer 1.0.1 (MP3 decoder), JavaZOOM, GNU LGPL                     http://www.javazoom.net/javalayer/javalayer.html
 JOrbis 0.0.17.4 (OGG Vorbis decoder), JCraft, GNU LGPL              http://www.jcraft.com/jorbis/
 jFLAC codec 1.5.2 (FLAC decoder)                                    https://github.com/nguillaumin/jflac
-  These libraries are included unmodified inside the jar (jar-in-jar) and keep their own licenses (see each
-  project page).
+  These libraries are included unmodified inside the jar (jar-in-jar) as separate files, so they can be replaced, and
+  keep their own licenses (see each project page). LGPL text inside the jar: licenses/LGPL-2.1.txt
 
 
 Lyrics engine (downloaded by the user, not included)
